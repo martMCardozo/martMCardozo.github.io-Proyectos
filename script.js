@@ -9,9 +9,9 @@ window.addEventListener('scroll', () => {
     const visiblePart = windowBottom - footerTop;
     const progress = Math.min(visiblePart / footerHeight, 1);
 
-    const r = Math.round(98 - (98 - 0) * progress);
-    const g = Math.round(185 - (185 - 0) * progress);
-    const b = Math.round(175 - (175 - 0) * progress);
+    const r = Math.round(98 - (98 - 40) * progress);
+    const g = Math.round(185 - (185 - 132) * progress);
+    const b = Math.round(175 - (175 - 121) * progress);
 
     footer.style.backgroundColor = `rgb(${r}, ${g}, ${b})`;
 //98 185 175
